@@ -22,7 +22,7 @@ ARG TKN_RELEASE=0.47.0
 # renovate: datasource=github-tags depName=knative/client
 ARG KN_RELEASE=1.24.1
 # renovate: datasource=github-tags depName=argoproj/argo-cd
-ARG ARGOCD_RELEASE=3.6.3
+ARG ARGOCD_RELEASE=3.6.4
 # renovate: datasource=github-tags depName=kubevirt/kubevirt
 ARG KUBEVIRT_RELEASE=1.10.0
 # renovate: datasource=github-tags depName=migtools/oadp-cli
