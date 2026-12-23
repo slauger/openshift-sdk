@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1797914121 AS unarchive
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1798025677 AS unarchive
 
 ARG OPENSHIFT_RELEASE
 ENV OPENSHIFT_RELEASE=${OPENSHIFT_RELEASE}
@@ -118,7 +118,7 @@ RUN { curl -vfLO https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/oc
     chmod 0755 /usr/local/bin/oc-mirror && \
     rm oc-mirror.rhel9.tar.gz
 
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1797914121
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1798025677
 
 LABEL maintainer="simon@lauger.de"
 
